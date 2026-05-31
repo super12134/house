@@ -1,0 +1,16 @@
+{
+  "name": "house-rental-backend",
+  "version": "1.0.0",
+  "description": "房屋租赁管理系统后端",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.10"
+  }
+}
